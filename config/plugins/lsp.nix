@@ -37,6 +37,8 @@
 
       docker_language_server.enable = true;
 
+      tsgo.enable = true;
+
       prismals = {
         enable = true;
         package = pkgs.prisma-language-server;
@@ -60,19 +62,6 @@
         gt = "type_definition";
         "<leader>rn" = "rename";
         "<leader>c" = "code_action";
-      };
-    };
-  };
-
-  plugins.typescript-tools = {
-    enable = true;
-
-    settings = {
-      tsserver_format_options = {
-        semicolons = "insert";
-        indentSize = 4;
-        baseIndentSize = 4;
-        tabSize = 4;
       };
     };
   };
