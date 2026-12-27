@@ -1,7 +1,6 @@
 {...}: {
-  clipboard = {
-    register = "unnamed";
-  };
+  clipboard.register = "unnamed";
+  globals.clipboard = "osc52";
 
   keymaps = [
     {
