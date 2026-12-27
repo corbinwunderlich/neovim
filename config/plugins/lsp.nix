@@ -60,7 +60,17 @@
     };
   };
 
-  plugins.rustaceanvim.enable = true;
+  plugins.rustaceanvim = {
+    enable = true;
+
+    settings = {
+      server = {
+        default_settings = {
+          check.allTargets = false;
+        };
+      };
+    };
+  };
 
   plugins.lsp-format = {
     enable = true;
